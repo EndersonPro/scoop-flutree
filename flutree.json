@@ -1,0 +1,22 @@
+{
+    "version": "1.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/EndersonPro/flutree/releases/download/v1.1.1/flutree-1.1.1-windows-amd64.zip",
+            "bin": [
+                "flutree.exe"
+            ],
+            "hash": "cb94ee5651b018b97fa4178666609bdeec54e09172768ecebaf6db55a1e954a8"
+        },
+        "arm64": {
+            "url": "https://github.com/EndersonPro/flutree/releases/download/v1.1.1/flutree-1.1.1-windows-arm64.zip",
+            "bin": [
+                "flutree.exe"
+            ],
+            "hash": "51a1f492af47d5255daadea3f647a1dc420e041c29b2693644d50f7b46f51c55"
+        }
+    },
+    "homepage": "https://github.com/EndersonPro/flutree",
+    "license": "MIT",
+    "description": "Manage Git worktrees for multi-package Flutter workflows."
+}
