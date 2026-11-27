@@ -1,19 +1,19 @@
 {
-    "version": "1.1.1",
+    "version": "2.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EndersonPro/flutree/releases/download/v1.1.1/flutree-1.1.1-windows-amd64.zip",
+            "url": "https://github.com/EndersonPro/flutree/releases/download/v2.0.0/flutree-2.0.0-windows-amd64.zip",
             "bin": [
                 "flutree.exe"
             ],
-            "hash": "cb94ee5651b018b97fa4178666609bdeec54e09172768ecebaf6db55a1e954a8"
+            "hash": "078de6a2d5b9db13c2f66ec2784187125c553602ceb643f414db6c7dfbde1668"
         },
         "arm64": {
-            "url": "https://github.com/EndersonPro/flutree/releases/download/v1.1.1/flutree-1.1.1-windows-arm64.zip",
+            "url": "https://github.com/EndersonPro/flutree/releases/download/v2.0.0/flutree-2.0.0-windows-arm64.zip",
             "bin": [
                 "flutree.exe"
             ],
-            "hash": "51a1f492af47d5255daadea3f647a1dc420e041c29b2693644d50f7b46f51c55"
+            "hash": "485736a1e16b5ce35176941c9fb909dcfbcb29064c723ef3844de5a972b3263c"
         }
     },
     "homepage": "https://github.com/EndersonPro/flutree",
